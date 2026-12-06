@@ -1,0 +1,1370 @@
+{
+"LG|DualCool": {
+"name": "LG DualCool (9,000 BTU)",
+"cents": 65000
+},
+"LG|ARTCOOL": {
+"name": "LG ARTCOOL (9,000 BTU)",
+"cents": 110000
+},
+"Samsung|WindFree": {
+"name": "Samsung WindFree (9,000 BTU)",
+"cents": 75000
+},
+"Samsung|Cebu": {
+"name": "Samsung Cebu (9,000 BTU)",
+"cents": 65000
+},
+"Daikin|Perfera": {
+"name": "Daikin Perfera (9,000 BTU)",
+"cents": 120000
+},
+"Daikin|Emura": {
+"name": "Daikin Emura (9,000 BTU)",
+"cents": 150000
+},
+"Mitsubishi Electric|MSZ-AP": {
+"name": "Mitsubishi Electric MSZ-AP (9,000 BTU)",
+"cents": 90000
+},
+"Mitsubishi Electric|MSZ-LN Pearl White": {
+"name": "Mitsubishi Electric MSZ-LN Pearl White (9,000 BTU)",
+"cents": 160000
+},
+"Mitsubishi Electric|MSZ-LN Onyx Black": {
+"name": "Mitsubishi Electric MSZ-LN Onyx Black (9,000 BTU)",
+"cents": 160000
+},
+"Mitsubishi Electric|MSZ-EF Black": {
+"name": "Mitsubishi Electric MSZ-EF Black (9,000 BTU)",
+"cents": 140000
+},
+"Panasonic|Etherea": {
+"name": "Panasonic Etherea (9,000 BTU)",
+"cents": 90000
+},
+"Gree|Fairy Silver": {
+"name": "Gree Fairy Silver (9,000 BTU)",
+"cents": 55000
+},
+"Haier|Flexis Black": {
+"name": "Haier Flexis Black (9,000 BTU)",
+"cents": 70000
+},
+"Hisense|Energy Pro": {
+"name": "Hisense Energy Pro (9,000 BTU)",
+"cents": 60000
+},
+"TCL|FreshIN T-Pro": {
+"name": "TCL FreshIN T-Pro (9,000 BTU)",
+"cents": 60000
+},
+"Bosch|Climate 5000i": {
+"name": "Bosch Climate 5000i (9,000 BTU)",
+"cents": 90000
+},
+"Midea|Springer Inverter": {
+"name": "Midea Springer Inverter (9,000 BTU)",
+"cents": 55000
+},
+"Fujitsu General|KG Halcyon": {
+"name": "Fujitsu General KG Halcyon (9,000 BTU)",
+"cents": 85000
+},
+"Carrier|Performance Split": {
+"name": "Carrier Performance Split (9,000 BTU)",
+"cents": 75000
+},
+"Pioneer|Inverter Series": {
+"name": "Pioneer Inverter Series (9,000 BTU)",
+"cents": 50000
+},
+"Hyundai|Split Inverter": {
+"name": "Hyundai Split Inverter (9,000 BTU)",
+"cents": 48000
+},
+"Toshiba|Haori": {
+"name": "Toshiba Haori (9,000 BTU)",
+"cents": 110000
+},
+"Midea|Duo Portable": {
+"name": "Midea Duo Portable (12,000 BTU)",
+"cents": 49900
+},
+"Midea|Smart 9000 BTU": {
+"name": "Midea Smart 9000 BTU (9,000 BTU)",
+"cents": 34900
+},
+"Comfee|7000 BTU Smart": {
+"name": "Comfee 7000 BTU Smart (7,000 BTU)",
+"cents": 24900
+},
+"Hisense|Smart Portable": {
+"name": "Hisense Smart Portable (10,000 BTU)",
+"cents": 35000
+},
+"Whynter|ARC Series": {
+"name": "Whynter ARC Series (8,000 BTU)",
+"cents": 45000
+},
+"De'Longhi|Pinguino Care4Me": {
+"name": "De'Longhi Pinguino Care4Me (11,000 BTU)",
+"cents": 59900
+},
+"De'Longhi|Pinguino Classic": {
+"name": "De'Longhi Pinguino Classic (9,000 BTU)",
+"cents": 44900
+},
+"Electrolux|ChillFlex Pro": {
+"name": "Electrolux ChillFlex Pro (9,000 BTU)",
+"cents": 45000
+},
+"VEVOR|ProCool": {
+"name": "VEVOR ProCool (10,000 BTU)",
+"cents": 29900
+},
+"Costway|Portable AC": {
+"name": "Costway Portable AC (8,000 BTU)",
+"cents": 25000
+},
+"Midea|PortaSplit": {
+"name": "Midea PortaSplit (12,000 BTU)",
+"cents": 89900
+},
+"Carrier|Infinity Central": {
+"name": "Carrier Infinity Central (12,000 BTU)",
+"cents": 200000
+},
+"Trane|XV20i System": {
+"name": "Trane XV20i System (18,000 BTU)",
+"cents": 300000
+},
+"Lennox|SL28": {
+"name": "Lennox SL28 (18,000 BTU)",
+"cents": 300000
+},
+"York|Affinity": {
+"name": "York Affinity (18,000 BTU)",
+"cents": 250000
+},
+"Rheem|Prestige": {
+"name": "Rheem Prestige (18,000 BTU)",
+"cents": 250000
+},
+"Goodman|GSXC18": {
+"name": "Goodman GSXC18 (18,000 BTU)",
+"cents": 180000
+},
+"LG|Window Dual Inverter": {
+"name": "LG Window Dual Inverter (8,000 BTU)",
+"cents": 35000
+},
+"Soleus Air|Saddle AC": {
+"name": "Soleus Air Saddle AC (8,000 BTU)",
+"cents": 29900
+},
+"Mitsubishi Heavy|Ceiling Suspended": {
+"name": "Mitsubishi Heavy Ceiling Suspended (18,000 BTU)",
+"cents": 180000
+},
+"Mitsubishi Electric|Cassette System": {
+"name": "Mitsubishi Electric Cassette System (18,000 BTU)",
+"cents": 220000
+},
+"Bosch|Floor Standing": {
+"name": "Bosch Floor Standing (24,000 BTU)",
+"cents": 250000
+},
+"Haier|Floor Console": {
+"name": "Haier Floor Console (18,000 BTU)",
+"cents": 150000
+},
+"Bosch|Climate 3000i": {
+"name": "Bosch Climate 3000i (9,000 BTU)",
+"cents": 60000
+},
+"Bosch|Climate 6000i": {
+"name": "Bosch Climate 6000i (9,000 BTU)",
+"cents": 95000
+},
+"Bosch|Climate 7000i": {
+"name": "Bosch Climate 7000i (9,000 BTU)",
+"cents": 110000
+},
+"Bosch|Climate 8000i": {
+"name": "Bosch Climate 8000i (9,000 BTU)",
+"cents": 140000
+},
+"Bosch|Climate 9100i": {
+"name": "Bosch Climate 9100i (9,000 BTU)",
+"cents": 170000
+},
+"Bosch|Cool 2000 Portable": {
+"name": "Bosch Cool 2000 Portable (9,000 BTU)",
+"cents": 35000
+},
+"Bosch|Cool 3000 Portable": {
+"name": "Bosch Cool 3000 Portable (9,000 BTU)",
+"cents": 45000
+},
+"Bosch|Cool 4000 Portable": {
+"name": "Bosch Cool 4000 Portable (9,000 BTU)",
+"cents": 55000
+},
+"Carrier|Comfort 13 Central": {
+"name": "Carrier Comfort 13 Central (18,000 BTU)",
+"cents": 190000
+},
+"Carrier|Comfort 15 Central": {
+"name": "Carrier Comfort 15 Central (18,000 BTU)",
+"cents": 220000
+},
+"Carrier|Performance 16 Central": {
+"name": "Carrier Performance 16 Central (18,000 BTU)",
+"cents": 260000
+},
+"Carrier|Performance 17 Central": {
+"name": "Carrier Performance 17 Central (18,000 BTU)",
+"cents": 290000
+},
+"Carrier|Infinity 21 Central": {
+"name": "Carrier Infinity 21 Central (18,000 BTU)",
+"cents": 360000
+},
+"Carrier|Infinity 26 Greenspeed": {
+"name": "Carrier Infinity 26 Greenspeed (18,000 BTU)",
+"cents": 450000
+},
+"Carrier|Comfort Ductless Split": {
+"name": "Carrier Comfort Ductless Split (9,000 BTU)",
+"cents": 70000
+},
+"Carrier|Infinity Ductless Split": {
+"name": "Carrier Infinity Ductless Split (9,000 BTU)",
+"cents": 130000
+},
+"Comfee|Eco Friendly Pro 9000 BTU": {
+"name": "Comfee Eco Friendly Pro 9000 BTU (9,000 BTU)",
+"cents": 29900
+},
+"Comfee|Breezy Cool Pro 2.6": {
+"name": "Comfee Breezy Cool Pro 2.6 (9,000 BTU)",
+"cents": 32900
+},
+"Comfee|Sognidoro 09E": {
+"name": "Comfee Sognidoro 09E (9,000 BTU)",
+"cents": 27900
+},
+"Comfee|Sognidoro 12E": {
+"name": "Comfee Sognidoro 12E (9,000 BTU)",
+"cents": 34900
+},
+"Comfee|MPPH-09CRN7": {
+"name": "Comfee MPPH-09CRN7 (9,000 BTU)",
+"cents": 28900
+},
+"Comfee|MPPH-12CRN7": {
+"name": "Comfee MPPH-12CRN7 (9,000 BTU)",
+"cents": 35900
+},
+"Comfee|MSAF5-09 Quick-Connect Split": {
+"name": "Comfee MSAF5-09 Quick-Connect Split (9,000 BTU)",
+"cents": 45000
+},
+"Comfee|MSAF5-12 Quick-Connect Split": {
+"name": "Comfee MSAF5-12 Quick-Connect Split (9,000 BTU)",
+"cents": 52000
+},
+"Comfee|MSAF5-18 Quick-Connect Split": {
+"name": "Comfee MSAF5-18 Quick-Connect Split (9,000 BTU)",
+"cents": 75000
+},
+"Costway|7000 BTU Compact Portable": {
+"name": "Costway 7000 BTU Compact Portable (9,000 BTU)",
+"cents": 22000
+},
+"Costway|8000 BTU 3-in-1 Portable": {
+"name": "Costway 8000 BTU 3-in-1 Portable (9,000 BTU)",
+"cents": 24000
+},
+"Costway|9000 BTU 4-in-1 Portable": {
+"name": "Costway 9000 BTU 4-in-1 Portable (9,000 BTU)",
+"cents": 27000
+},
+"Costway|10000 BTU Smart WiFi Portable": {
+"name": "Costway 10000 BTU Smart WiFi Portable (9,000 BTU)",
+"cents": 30000
+},
+"Costway|12000 BTU Portable with Heat": {
+"name": "Costway 12000 BTU Portable with Heat (9,000 BTU)",
+"cents": 36000
+},
+"Costway|14000 BTU Dual Hose Portable": {
+"name": "Costway 14000 BTU Dual Hose Portable (9,000 BTU)",
+"cents": 43000
+},
+"Costway|12000 BTU Mini Split": {
+"name": "Costway 12000 BTU Mini Split (9,000 BTU)",
+"cents": 52000
+},
+"Costway|18000 BTU Mini Split": {
+"name": "Costway 18000 BTU Mini Split (9,000 BTU)",
+"cents": 70000
+},
+"Costway|8000 BTU Window AC": {
+"name": "Costway 8000 BTU Window AC (6,000 BTU)",
+"cents": 26000
+},
+"Daikin|Sensira": {
+"name": "Daikin Sensira (9,000 BTU)",
+"cents": 65000
+},
+"Daikin|Comfora": {
+"name": "Daikin Comfora (9,000 BTU)",
+"cents": 75000
+},
+"Daikin|Siesta": {
+"name": "Daikin Siesta (9,000 BTU)",
+"cents": 60000
+},
+"Daikin|Stylish": {
+"name": "Daikin Stylish (9,000 BTU)",
+"cents": 130000
+},
+"Daikin|Ururu Sarara": {
+"name": "Daikin Ururu Sarara (9,000 BTU)",
+"cents": 220000
+},
+"Daikin|Perfera Floor Standing": {
+"name": "Daikin Perfera Floor Standing (18,000 BTU)",
+"cents": 160000
+},
+"Daikin|Sky Air Round-Flow Cassette": {
+"name": "Daikin Sky Air Round-Flow Cassette (18,000 BTU)",
+"cents": 220000
+},
+"Daikin|Multi+ MXM Multi-Split": {
+"name": "Daikin Multi+ MXM Multi-Split (18,000 BTU)",
+"cents": 180000
+},
+"De'Longhi|Pinguino PAC EM77": {
+"name": "De'Longhi Pinguino PAC EM77 (9,000 BTU)",
+"cents": 39900
+},
+"De'Longhi|Pinguino PAC EL92 Silent": {
+"name": "De'Longhi Pinguino PAC EL92 Silent (9,000 BTU)",
+"cents": 54900
+},
+"De'Longhi|Pinguino PAC EL112 CST WiFi": {
+"name": "De'Longhi Pinguino PAC EL112 CST WiFi (9,000 BTU)",
+"cents": 69900
+},
+"De'Longhi|Pinguino PAC EX100 Silent": {
+"name": "De'Longhi Pinguino PAC EX100 Silent (9,000 BTU)",
+"cents": 74900
+},
+"De'Longhi|Pinguino PAC EX120 Silent": {
+"name": "De'Longhi Pinguino PAC EX120 Silent (9,000 BTU)",
+"cents": 84900
+},
+"De'Longhi|Pinguino PAC EX130 CST WiFi": {
+"name": "De'Longhi Pinguino PAC EX130 CST WiFi (9,000 BTU)",
+"cents": 94900
+},
+"De'Longhi|Pinguino PAC N82 Eco": {
+"name": "De'Longhi Pinguino PAC N82 Eco (9,000 BTU)",
+"cents": 42900
+},
+"De'Longhi|Pinguino PAC N90 Eco Silent": {
+"name": "De'Longhi Pinguino PAC N90 Eco Silent (9,000 BTU)",
+"cents": 47900
+},
+"Electrolux|ChillFlex Pro 9000": {
+"name": "Electrolux ChillFlex Pro 9000 (9,000 BTU)",
+"cents": 43000
+},
+"Electrolux|ChillFlex Pro 12000": {
+"name": "Electrolux ChillFlex Pro 12000 (9,000 BTU)",
+"cents": 52000
+},
+"Electrolux|ChillFlex Pro Top 14000 Heat & Cool": {
+"name": "Electrolux ChillFlex Pro Top 14000 Heat & Cool (9,000 BTU)",
+"cents": 65000
+},
+"Electrolux|Comfort 600 Portable": {
+"name": "Electrolux Comfort 600 Portable (9,000 BTU)",
+"cents": 48000
+},
+"Electrolux|AirFlower Pro": {
+"name": "Electrolux AirFlower Pro (9,000 BTU)",
+"cents": 60000
+},
+"Electrolux|Portofino Super DC": {
+"name": "Electrolux Portofino Super DC (9,000 BTU)",
+"cents": 65000
+},
+"Electrolux|Monaco Super DC": {
+"name": "Electrolux Monaco Super DC (9,000 BTU)",
+"cents": 70000
+},
+"Electrolux|Arctic X Super DC": {
+"name": "Electrolux Arctic X Super DC (9,000 BTU)",
+"cents": 80000
+},
+"Electrolux|Nordic Heat Pump": {
+"name": "Electrolux Nordic Heat Pump (9,000 BTU)",
+"cents": 110000
+},
+"Fujitsu General|KM Series": {
+"name": "Fujitsu General KM Series (9,000 BTU)",
+"cents": 75000
+},
+"Fujitsu General|KP Eco": {
+"name": "Fujitsu General KP Eco (9,000 BTU)",
+"cents": 65000
+},
+"Fujitsu General|KL Series": {
+"name": "Fujitsu General KL Series (9,000 BTU)",
+"cents": 80000
+},
+"Fujitsu General|KE Designer": {
+"name": "Fujitsu General KE Designer (9,000 BTU)",
+"cents": 110000
+},
+"Fujitsu General|Nocria X": {
+"name": "Fujitsu General Nocria X (9,000 BTU)",
+"cents": 190000
+},
+"Fujitsu General|KV Floor Console": {
+"name": "Fujitsu General KV Floor Console (18,000 BTU)",
+"cents": 150000
+},
+"Fujitsu General|Compact Cassette AUXG": {
+"name": "Fujitsu General Compact Cassette AUXG (18,000 BTU)",
+"cents": 180000
+},
+"Fujitsu General|Slim Duct ARXG": {
+"name": "Fujitsu General Slim Duct ARXG (18,000 BTU)",
+"cents": 170000
+},
+"Fujitsu General|Multi-Split AOYG": {
+"name": "Fujitsu General Multi-Split AOYG (18,000 BTU)",
+"cents": 190000
+},
+"Goodman|GSX14": {
+"name": "Goodman GSX14 (18,000 BTU)",
+"cents": 150000
+},
+"Goodman|GSX16": {
+"name": "Goodman GSX16 (18,000 BTU)",
+"cents": 170000
+},
+"Goodman|GSXC16": {
+"name": "Goodman GSXC16 (18,000 BTU)",
+"cents": 190000
+},
+"Goodman|GSXN3": {
+"name": "Goodman GSXN3 (18,000 BTU)",
+"cents": 160000
+},
+"Goodman|GSXH5": {
+"name": "Goodman GSXH5 (18,000 BTU)",
+"cents": 180000
+},
+"Goodman|GSXV9 Inverter": {
+"name": "Goodman GSXV9 Inverter (18,000 BTU)",
+"cents": 260000
+},
+"Goodman|GSZ14 Heat Pump": {
+"name": "Goodman GSZ14 Heat Pump (18,000 BTU)",
+"cents": 170000
+},
+"Goodman|GSZC18 Heat Pump": {
+"name": "Goodman GSZC18 Heat Pump (18,000 BTU)",
+"cents": 240000
+},
+"Goodman|GSZV9 Inverter Heat Pump": {
+"name": "Goodman GSZV9 Inverter Heat Pump (18,000 BTU)",
+"cents": 290000
+},
+"Gree|Pular": {
+"name": "Gree Pular (9,000 BTU)",
+"cents": 50000
+},
+"Gree|Bora": {
+"name": "Gree Bora (9,000 BTU)",
+"cents": 48000
+},
+"Gree|Lomo": {
+"name": "Gree Lomo (9,000 BTU)",
+"cents": 52000
+},
+"Gree|Charmo": {
+"name": "Gree Charmo (9,000 BTU)",
+"cents": 60000
+},
+"Gree|Amber Prestige": {
+"name": "Gree Amber Prestige (9,000 BTU)",
+"cents": 95000
+},
+"Gree|U-Crown": {
+"name": "Gree U-Crown (9,000 BTU)",
+"cents": 110000
+},
+"Gree|Clivia": {
+"name": "Gree Clivia (9,000 BTU)",
+"cents": 90000
+},
+"Gree|Soyal": {
+"name": "Gree Soyal (9,000 BTU)",
+"cents": 130000
+},
+"Gree|Shiny Portable": {
+"name": "Gree Shiny Portable (9,000 BTU)",
+"cents": 38000
+},
+"Haier|Pearl Plus": {
+"name": "Haier Pearl Plus (9,000 BTU)",
+"cents": 50000
+},
+"Haier|Tundra Plus": {
+"name": "Haier Tundra Plus (9,000 BTU)",
+"cents": 48000
+},
+"Haier|Tide Plus": {
+"name": "Haier Tide Plus (9,000 BTU)",
+"cents": 52000
+},
+"Haier|Revive Plus": {
+"name": "Haier Revive Plus (9,000 BTU)",
+"cents": 55000
+},
+"Haier|Jade Plus": {
+"name": "Haier Jade Plus (9,000 BTU)",
+"cents": 90000
+},
+"Haier|Flexis Plus White": {
+"name": "Haier Flexis Plus White (9,000 BTU)",
+"cents": 75000
+},
+"Haier|Expert Plus": {
+"name": "Haier Expert Plus (9,000 BTU)",
+"cents": 85000
+},
+"Haier|Round-Flow Cassette": {
+"name": "Haier Round-Flow Cassette (18,000 BTU)",
+"cents": 160000
+},
+"Hisense|Easy Smart": {
+"name": "Hisense Easy Smart (9,000 BTU)",
+"cents": 45000
+},
+"Hisense|New Comfort": {
+"name": "Hisense New Comfort (9,000 BTU)",
+"cents": 48000
+},
+"Hisense|Wings": {
+"name": "Hisense Wings (9,000 BTU)",
+"cents": 52000
+},
+"Hisense|Hi-Comfort": {
+"name": "Hisense Hi-Comfort (9,000 BTU)",
+"cents": 56000
+},
+"Hisense|Eco Smart": {
+"name": "Hisense Eco Smart (9,000 BTU)",
+"cents": 50000
+},
+"Hisense|Silentium Pro": {
+"name": "Hisense Silentium Pro (9,000 BTU)",
+"cents": 80000
+},
+"Hisense|Fresh Master": {
+"name": "Hisense Fresh Master (9,000 BTU)",
+"cents": 90000
+},
+"Hisense|Energy Pro X": {
+"name": "Hisense Energy Pro X (9,000 BTU)",
+"cents": 85000
+},
+"Hyundai|Wall Split 9000 BTU": {
+"name": "Hyundai Wall Split 9000 BTU (9,000 BTU)",
+"cents": 42000
+},
+"Hyundai|Wall Split 12000 BTU": {
+"name": "Hyundai Wall Split 12000 BTU (9,000 BTU)",
+"cents": 48000
+},
+"Hyundai|Wall Split 18000 BTU": {
+"name": "Hyundai Wall Split 18000 BTU (9,000 BTU)",
+"cents": 70000
+},
+"Hyundai|Wall Split 24000 BTU": {
+"name": "Hyundai Wall Split 24000 BTU (9,000 BTU)",
+"cents": 90000
+},
+"Hyundai|Portable 9000 BTU": {
+"name": "Hyundai Portable 9000 BTU (9,000 BTU)",
+"cents": 30000
+},
+"Hyundai|Portable 12000 BTU": {
+"name": "Hyundai Portable 12000 BTU (9,000 BTU)",
+"cents": 38000
+},
+"Hyundai|Window 8000 BTU": {
+"name": "Hyundai Window 8000 BTU (6,000 BTU)",
+"cents": 28000
+},
+"Hyundai|Floor-Ceiling 36000 BTU": {
+"name": "Hyundai Floor-Ceiling 36000 BTU (18,000 BTU)",
+"cents": 150000
+},
+"Hyundai|Dual Multi-Split": {
+"name": "Hyundai Dual Multi-Split (18,000 BTU)",
+"cents": 130000
+},
+"LG|Standard Plus": {
+"name": "LG Standard Plus (9,000 BTU)",
+"cents": 60000
+},
+"LG|Libero Smart": {
+"name": "LG Libero Smart (9,000 BTU)",
+"cents": 55000
+},
+"LG|DualCool Deluxe": {
+"name": "LG DualCool Deluxe (9,000 BTU)",
+"cents": 85000
+},
+"LG|ARTCOOL Gallery": {
+"name": "LG ARTCOOL Gallery (9,000 BTU)",
+"cents": 150000
+},
+"LG|DualCool Portable Inverter": {
+"name": "LG DualCool Portable Inverter (9,000 BTU)",
+"cents": 65000
+},
+"LG|Multi F Multi-Split": {
+"name": "LG Multi F Multi-Split (18,000 BTU)",
+"cents": 170000
+},
+"LG|4-Way Cassette": {
+"name": "LG 4-Way Cassette (18,000 BTU)",
+"cents": 190000
+},
+"Lennox|Merit ML14XC1": {
+"name": "Lennox Merit ML14XC1 (18,000 BTU)",
+"cents": 200000
+},
+"Lennox|Merit ML17XC1": {
+"name": "Lennox Merit ML17XC1 (18,000 BTU)",
+"cents": 230000
+},
+"Lennox|Merit ML18XC2": {
+"name": "Lennox Merit ML18XC2 (18,000 BTU)",
+"cents": 260000
+},
+"Lennox|Elite EL16XC1": {
+"name": "Lennox Elite EL16XC1 (18,000 BTU)",
+"cents": 270000
+},
+"Lennox|Elite EL17XC1": {
+"name": "Lennox Elite EL17XC1 (18,000 BTU)",
+"cents": 290000
+},
+"Lennox|Elite EL18XCV": {
+"name": "Lennox Elite EL18XCV (18,000 BTU)",
+"cents": 340000
+},
+"Lennox|Signature XC20": {
+"name": "Lennox Signature XC20 (18,000 BTU)",
+"cents": 380000
+},
+"Lennox|Signature XC21": {
+"name": "Lennox Signature XC21 (18,000 BTU)",
+"cents": 420000
+},
+"Lennox|Signature SL25XCV": {
+"name": "Lennox Signature SL25XCV (18,000 BTU)",
+"cents": 480000
+},
+"Midea|Xtreme Save": {
+"name": "Midea Xtreme Save (9,000 BTU)",
+"cents": 50000
+},
+"Midea|All Easy Pro": {
+"name": "Midea All Easy Pro (9,000 BTU)",
+"cents": 55000
+},
+"Midea|Breezeless E": {
+"name": "Midea Breezeless E (9,000 BTU)",
+"cents": 80000
+},
+"Midea|Oasis Plus": {
+"name": "Midea Oasis Plus (9,000 BTU)",
+"cents": 90000
+},
+"Midea|Silent Cool 26 Pro": {
+"name": "Midea Silent Cool 26 Pro (9,000 BTU)",
+"cents": 39900
+},
+"Midea|U-Shaped Window Inverter": {
+"name": "Midea U-Shaped Window Inverter (6,000 BTU)",
+"cents": 38000
+},
+"Mitsubishi Electric|MSZ-HR": {
+"name": "Mitsubishi Electric MSZ-HR (9,000 BTU)",
+"cents": 70000
+},
+"Mitsubishi Electric|MSZ-AY": {
+"name": "Mitsubishi Electric MSZ-AY (9,000 BTU)",
+"cents": 95000
+},
+"Mitsubishi Electric|MSZ-EF Silver": {
+"name": "Mitsubishi Electric MSZ-EF Silver (9,000 BTU)",
+"cents": 140000
+},
+"Mitsubishi Electric|MSZ-RW": {
+"name": "Mitsubishi Electric MSZ-RW (9,000 BTU)",
+"cents": 190000
+},
+"Mitsubishi Electric|MFZ-KW Floor Standing": {
+"name": "Mitsubishi Electric MFZ-KW Floor Standing (18,000 BTU)",
+"cents": 190000
+},
+"Mitsubishi Heavy|SRK-ZSP": {
+"name": "Mitsubishi Heavy SRK-ZSP (9,000 BTU)",
+"cents": 65000
+},
+"Mitsubishi Heavy|SRK-ZMP": {
+"name": "Mitsubishi Heavy SRK-ZMP (9,000 BTU)",
+"cents": 60000
+},
+"Mitsubishi Heavy|SRK-ZS Premium": {
+"name": "Mitsubishi Heavy SRK-ZS Premium (9,000 BTU)",
+"cents": 85000
+},
+"Mitsubishi Heavy|SRK-ZR Diamond": {
+"name": "Mitsubishi Heavy SRK-ZR Diamond (9,000 BTU)",
+"cents": 140000
+},
+"Mitsubishi Heavy|SRF-ZS Floor Console": {
+"name": "Mitsubishi Heavy SRF-ZS Floor Console (18,000 BTU)",
+"cents": 160000
+},
+"Mitsubishi Heavy|FDTC Compact Cassette": {
+"name": "Mitsubishi Heavy FDTC Compact Cassette (18,000 BTU)",
+"cents": 190000
+},
+"Mitsubishi Heavy|FDT 4-Way Cassette": {
+"name": "Mitsubishi Heavy FDT 4-Way Cassette (18,000 BTU)",
+"cents": 230000
+},
+"Mitsubishi Heavy|FDUM Ducted": {
+"name": "Mitsubishi Heavy FDUM Ducted (18,000 BTU)",
+"cents": 210000
+},
+"Mitsubishi Heavy|SCM Multi-Split": {
+"name": "Mitsubishi Heavy SCM Multi-Split (18,000 BTU)",
+"cents": 180000
+},
+"Panasonic|TZ Super Compact": {
+"name": "Panasonic TZ Super Compact (9,000 BTU)",
+"cents": 70000
+},
+"Panasonic|BZ": {
+"name": "Panasonic BZ (9,000 BTU)",
+"cents": 60000
+},
+"Panasonic|RZ": {
+"name": "Panasonic RZ (9,000 BTU)",
+"cents": 65000
+},
+"Panasonic|FZ": {
+"name": "Panasonic FZ (9,000 BTU)",
+"cents": 62000
+},
+"Panasonic|Etherea Graphite": {
+"name": "Panasonic Etherea Graphite (9,000 BTU)",
+"cents": 110000
+},
+"Panasonic|VZ Heatcharge": {
+"name": "Panasonic VZ Heatcharge (9,000 BTU)",
+"cents": 200000
+},
+"Panasonic|HZ Flagship": {
+"name": "Panasonic HZ Flagship (9,000 BTU)",
+"cents": 160000
+},
+"Panasonic|Floor Console": {
+"name": "Panasonic Floor Console (18,000 BTU)",
+"cents": 150000
+},
+"Panasonic|PACi NX Cassette": {
+"name": "Panasonic PACi NX Cassette (18,000 BTU)",
+"cents": 220000
+},
+"Pioneer|Diamante 9000": {
+"name": "Pioneer Diamante 9000 (9,000 BTU)",
+"cents": 48000
+},
+"Pioneer|Diamante 12000": {
+"name": "Pioneer Diamante 12000 (9,000 BTU)",
+"cents": 52000
+},
+"Pioneer|WYT 24000": {
+"name": "Pioneer WYT 24000 (9,000 BTU)",
+"cents": 90000
+},
+"Pioneer|Diamante Ultra 12000": {
+"name": "Pioneer Diamante Ultra 12000 (9,000 BTU)",
+"cents": 75000
+},
+"Pioneer|Diamante Ultra 18000": {
+"name": "Pioneer Diamante Ultra 18000 (9,000 BTU)",
+"cents": 100000
+},
+"Pioneer|CYB Cassette": {
+"name": "Pioneer CYB Cassette (18,000 BTU)",
+"cents": 130000
+},
+"Pioneer|UYB Floor-Ceiling": {
+"name": "Pioneer UYB Floor-Ceiling (18,000 BTU)",
+"cents": 140000
+},
+"Pioneer|RYB Slim Ducted": {
+"name": "Pioneer RYB Slim Ducted (18,000 BTU)",
+"cents": 130000
+},
+"Pioneer|Multi-Zone Dual": {
+"name": "Pioneer Multi-Zone Dual (18,000 BTU)",
+"cents": 150000
+},
+"Rheem|Classic RA13": {
+"name": "Rheem Classic RA13 (18,000 BTU)",
+"cents": 170000
+},
+"Rheem|Classic RA14": {
+"name": "Rheem Classic RA14 (18,000 BTU)",
+"cents": 190000
+},
+"Rheem|Classic RA16": {
+"name": "Rheem Classic RA16 (18,000 BTU)",
+"cents": 220000
+},
+"Rheem|Classic Plus RA17": {
+"name": "Rheem Classic Plus RA17 (18,000 BTU)",
+"cents": 260000
+},
+"Rheem|Endeavor Classic RA14AZ": {
+"name": "Rheem Endeavor Classic RA14AZ (18,000 BTU)",
+"cents": 200000
+},
+"Rheem|Endeavor Classic Plus RA15AZ": {
+"name": "Rheem Endeavor Classic Plus RA15AZ (18,000 BTU)",
+"cents": 230000
+},
+"Rheem|Endeavor Prestige RA18AZV": {
+"name": "Rheem Endeavor Prestige RA18AZV (18,000 BTU)",
+"cents": 320000
+},
+"Rheem|Classic Heat Pump RP14": {
+"name": "Rheem Classic Heat Pump RP14 (18,000 BTU)",
+"cents": 210000
+},
+"Rheem|Prestige Heat Pump RP20": {
+"name": "Rheem Prestige Heat Pump RP20 (18,000 BTU)",
+"cents": 360000
+},
+"Samsung|Luzon": {
+"name": "Samsung Luzon (9,000 BTU)",
+"cents": 55000
+},
+"Samsung|AR35": {
+"name": "Samsung AR35 (9,000 BTU)",
+"cents": 50000
+},
+"Samsung|WindFree Comfort": {
+"name": "Samsung WindFree Comfort (9,000 BTU)",
+"cents": 70000
+},
+"Samsung|WindFree Avant": {
+"name": "Samsung WindFree Avant (9,000 BTU)",
+"cents": 90000
+},
+"Samsung|WindFree Elite": {
+"name": "Samsung WindFree Elite (9,000 BTU)",
+"cents": 120000
+},
+"Samsung|WindFree 1-Way Cassette": {
+"name": "Samsung WindFree 1-Way Cassette (18,000 BTU)",
+"cents": 150000
+},
+"Samsung|WindFree 4-Way Cassette": {
+"name": "Samsung WindFree 4-Way Cassette (18,000 BTU)",
+"cents": 190000
+},
+"Samsung|360 Cassette": {
+"name": "Samsung 360 Cassette (18,000 BTU)",
+"cents": 240000
+},
+"Soleus Air|Micro-Split Saddle 6000": {
+"name": "Soleus Air Micro-Split Saddle 6000 (6,000 BTU)",
+"cents": 32000
+},
+"Soleus Air|Saddle 8000": {
+"name": "Soleus Air Saddle 8000 (6,000 BTU)",
+"cents": 38000
+},
+"Soleus Air|Saddle 10000 with Heat": {
+"name": "Soleus Air Saddle 10000 with Heat (6,000 BTU)",
+"cents": 48000
+},
+"Soleus Air|Exclusive Window 6000": {
+"name": "Soleus Air Exclusive Window 6000 (6,000 BTU)",
+"cents": 25000
+},
+"Soleus Air|Window 8000": {
+"name": "Soleus Air Window 8000 (6,000 BTU)",
+"cents": 29000
+},
+"Soleus Air|Window 12000": {
+"name": "Soleus Air Window 12000 (6,000 BTU)",
+"cents": 38000
+},
+"Soleus Air|Portable 8000": {
+"name": "Soleus Air Portable 8000 (9,000 BTU)",
+"cents": 30000
+},
+"Soleus Air|Portable 10000": {
+"name": "Soleus Air Portable 10000 (9,000 BTU)",
+"cents": 35000
+},
+"Soleus Air|Portable 14000 Heat & Cool": {
+"name": "Soleus Air Portable 14000 Heat & Cool (9,000 BTU)",
+"cents": 48000
+},
+"TCL|Elite XA73": {
+"name": "TCL Elite XA73 (9,000 BTU)",
+"cents": 45000
+},
+"TCL|Ocarina": {
+"name": "TCL Ocarina (9,000 BTU)",
+"cents": 50000
+},
+"TCL|T-Smart": {
+"name": "TCL T-Smart (9,000 BTU)",
+"cents": 48000
+},
+"TCL|BreezeIN": {
+"name": "TCL BreezeIN (9,000 BTU)",
+"cents": 75000
+},
+"TCL|FreshIN 3.0": {
+"name": "TCL FreshIN 3.0 (9,000 BTU)",
+"cents": 85000
+},
+"TCL|Portable TAC-09CPB": {
+"name": "TCL Portable TAC-09CPB (9,000 BTU)",
+"cents": 28000
+},
+"TCL|Portable TAC-12CPB": {
+"name": "TCL Portable TAC-12CPB (9,000 BTU)",
+"cents": 34000
+},
+"TCL|Portable TAC-14CHPB Heat & Cool": {
+"name": "TCL Portable TAC-14CHPB Heat & Cool (9,000 BTU)",
+"cents": 43000
+},
+"TCL|Dual Multi-Split": {
+"name": "TCL Dual Multi-Split (18,000 BTU)",
+"cents": 120000
+},
+"Toshiba|Seiya": {
+"name": "Toshiba Seiya (9,000 BTU)",
+"cents": 55000
+},
+"Toshiba|Seiya 2": {
+"name": "Toshiba Seiya 2 (9,000 BTU)",
+"cents": 60000
+},
+"Toshiba|Yukai": {
+"name": "Toshiba Yukai (9,000 BTU)",
+"cents": 65000
+},
+"Toshiba|Shorai Edge": {
+"name": "Toshiba Shorai Edge (9,000 BTU)",
+"cents": 85000
+},
+"Toshiba|Shorai Edge Black": {
+"name": "Toshiba Shorai Edge Black (9,000 BTU)",
+"cents": 100000
+},
+"Toshiba|Daiseikai 9": {
+"name": "Toshiba Daiseikai 9 (9,000 BTU)",
+"cents": 150000
+},
+"Toshiba|Bi-Flow Console": {
+"name": "Toshiba Bi-Flow Console (18,000 BTU)",
+"cents": 150000
+},
+"Toshiba|4-Way Cassette SDI": {
+"name": "Toshiba 4-Way Cassette SDI (18,000 BTU)",
+"cents": 220000
+},
+"Toshiba|Multi-Split RAS-M": {
+"name": "Toshiba Multi-Split RAS-M (18,000 BTU)",
+"cents": 170000
+},
+"Trane|XR13": {
+"name": "Trane XR13 (18,000 BTU)",
+"cents": 220000
+},
+"Trane|XR14": {
+"name": "Trane XR14 (18,000 BTU)",
+"cents": 240000
+},
+"Trane|XR16": {
+"name": "Trane XR16 (18,000 BTU)",
+"cents": 280000
+},
+"Trane|XR17": {
+"name": "Trane XR17 (18,000 BTU)",
+"cents": 310000
+},
+"Trane|XL16i": {
+"name": "Trane XL16i (18,000 BTU)",
+"cents": 330000
+},
+"Trane|XL18i": {
+"name": "Trane XL18i (18,000 BTU)",
+"cents": 370000
+},
+"Trane|XV18": {
+"name": "Trane XV18 (18,000 BTU)",
+"cents": 420000
+},
+"Trane|XR15 Heat Pump": {
+"name": "Trane XR15 Heat Pump (18,000 BTU)",
+"cents": 270000
+},
+"Trane|XV19 Heat Pump": {
+"name": "Trane XV19 Heat Pump (18,000 BTU)",
+"cents": 440000
+},
+"VEVOR|Portable 8000 BTU": {
+"name": "VEVOR Portable 8000 BTU (9,000 BTU)",
+"cents": 25000
+},
+"VEVOR|Portable 10000 BTU": {
+"name": "VEVOR Portable 10000 BTU (9,000 BTU)",
+"cents": 29000
+},
+"VEVOR|Portable 14000 BTU Heat & Cool": {
+"name": "VEVOR Portable 14000 BTU Heat & Cool (9,000 BTU)",
+"cents": 42000
+},
+"VEVOR|Mini Split 9000 BTU": {
+"name": "VEVOR Mini Split 9000 BTU (9,000 BTU)",
+"cents": 42000
+},
+"VEVOR|Mini Split 12000 BTU": {
+"name": "VEVOR Mini Split 12000 BTU (9,000 BTU)",
+"cents": 48000
+},
+"VEVOR|Mini Split 18000 BTU": {
+"name": "VEVOR Mini Split 18000 BTU (9,000 BTU)",
+"cents": 68000
+},
+"VEVOR|Mini Split 24000 BTU": {
+"name": "VEVOR Mini Split 24000 BTU (9,000 BTU)",
+"cents": 85000
+},
+"VEVOR|Window 8000 BTU": {
+"name": "VEVOR Window 8000 BTU (6,000 BTU)",
+"cents": 26000
+},
+"VEVOR|Window 12000 BTU": {
+"name": "VEVOR Window 12000 BTU (6,000 BTU)",
+"cents": 34000
+},
+"Whynter|ARC-102CS": {
+"name": "Whynter ARC-102CS (9,000 BTU)",
+"cents": 38000
+},
+"Whynter|ARC-110WD": {
+"name": "Whynter ARC-110WD (9,000 BTU)",
+"cents": 42000
+},
+"Whynter|ARC-12S": {
+"name": "Whynter ARC-12S (9,000 BTU)",
+"cents": 43000
+},
+"Whynter|ARC-12SD": {
+"name": "Whynter ARC-12SD (9,000 BTU)",
+"cents": 47000
+},
+"Whynter|ARC-122DS Elite": {
+"name": "Whynter ARC-122DS Elite (9,000 BTU)",
+"cents": 48000
+},
+"Whynter|ARC-122DHP Heat & Cool": {
+"name": "Whynter ARC-122DHP Heat & Cool (9,000 BTU)",
+"cents": 54000
+},
+"Whynter|ARC-126MD": {
+"name": "Whynter ARC-126MD (9,000 BTU)",
+"cents": 43000
+},
+"Whynter|ARC-14S": {
+"name": "Whynter ARC-14S (9,000 BTU)",
+"cents": 52000
+},
+"Whynter|ARC-1230WN NEX Inverter": {
+"name": "Whynter ARC-1230WN NEX Inverter (12,000 BTU)",
+"cents": 59400
+},
+"York|LX YCE": {
+"name": "York LX YCE (18,000 BTU)",
+"cents": 180000
+},
+"York|LX YCG": {
+"name": "York LX YCG (18,000 BTU)",
+"cents": 200000
+},
+"York|LX YCS": {
+"name": "York LX YCS (18,000 BTU)",
+"cents": 210000
+},
+"York|LX YFK": {
+"name": "York LX YFK (18,000 BTU)",
+"cents": 230000
+},
+"York|Affinity YXT": {
+"name": "York Affinity YXT (18,000 BTU)",
+"cents": 300000
+},
+"York|Affinity YXV": {
+"name": "York Affinity YXV (18,000 BTU)",
+"cents": 360000
+},
+"York|LX YHG Heat Pump": {
+"name": "York LX YHG Heat Pump (18,000 BTU)",
+"cents": 220000
+},
+"York|Affinity YZT Heat Pump": {
+"name": "York Affinity YZT Heat Pump (18,000 BTU)",
+"cents": 330000
+},
+"York|Affinity YZV Heat Pump": {
+"name": "York Affinity YZV Heat Pump (18,000 BTU)",
+"cents": 390000
+},
+"Costway|9000 BTU Mini Split Air Conditioner and Heater A++ with Wi-Fi & App Control": {
+"name": "Costway 9000 BTU Mini Split Air Conditioner and Heater A++ with Wi-Fi & App Control (9,000 BTU)",
+"cents": 58000
+},
+"Costway|24000 BTU Mini Split AC and Heating System A++ with Wi-Fi & App Control": {
+"name": "Costway 24000 BTU Mini Split AC and Heating System A++ with Wi-Fi & App Control (24,000 BTU)",
+"cents": 100900
+},
+"Costway|5000 BTU 3-in-1 Portable with Drying": {
+"name": "Costway 5000 BTU 3-in-1 Portable with Drying (5,000 BTU)",
+"cents": 20200
+},
+"Costway|6250 BTU 3-in-1 Portable": {
+"name": "Costway 6250 BTU 3-in-1 Portable (6,250 BTU)",
+"cents": 19800
+},
+"Costway|Portable AC and Dehumidifier with Window Kit": {
+"name": "Costway Portable AC and Dehumidifier with Window Kit",
+"cents": 23300
+},
+"Black+Decker|BPP05WTB 5000 BTU Portable": {
+"name": "Black+Decker BPP05WTB 5000 BTU Portable (5,000 BTU)",
+"cents": 27400
+},
+"Costway|6500 BTU 3-in-1 Freestanding Portable": {
+"name": "Costway 6500 BTU 3-in-1 Freestanding Portable (6,500 BTU)",
+"cents": 20700
+},
+"Costway|6000 BTU 3-in-1 Portable with Drying": {
+"name": "Costway 6000 BTU 3-in-1 Portable with Drying (6,000 BTU)",
+"cents": 22800
+},
+"Costway|5000 BTU 4-in-1 Portable (White)": {
+"name": "Costway 5000 BTU 4-in-1 Portable (White) (5,000 BTU)",
+"cents": 21100
+},
+"Costway|5000 BTU 4-in-1 Portable": {
+"name": "Costway 5000 BTU 4-in-1 Portable (5,000 BTU)",
+"cents": 22900
+},
+"Costway|6000 BTU 3-in-1 Portable (9000 BTU ASHRAE)": {
+"name": "Costway 6000 BTU 3-in-1 Portable (9000 BTU ASHRAE) (6,000 BTU)",
+"cents": 22500
+},
+"Costway|5200 BTU 3-in-1 Portable": {
+"name": "Costway 5200 BTU 3-in-1 Portable (5,200 BTU)",
+"cents": 21600
+},
+"Costway|5100 BTU 3-in-1 Portable": {
+"name": "Costway 5100 BTU 3-in-1 Portable (5,100 BTU)",
+"cents": 19800
+},
+"Costway|6000 BTU 4-in-1 Portable": {
+"name": "Costway 6000 BTU 4-in-1 Portable (6,000 BTU)",
+"cents": 21100
+},
+"Costway|6000 BTU 3-in-1 Portable (10000 BTU ASHRAE)": {
+"name": "Costway 6000 BTU 3-in-1 Portable (10000 BTU ASHRAE) (6,000 BTU)",
+"cents": 24300
+},
+"Costway|8000 BTU 3-in-1 Portable with Sleep Mode": {
+"name": "Costway 8000 BTU 3-in-1 Portable with Sleep Mode (8,000 BTU)",
+"cents": 21600
+},
+"Costway|8000 BTU Portable with Dehumidifier": {
+"name": "Costway 8000 BTU Portable with Dehumidifier (8,000 BTU)",
+"cents": 22500
+},
+"Costway|10000 BTU ASHRAE 3-in-1 Portable": {
+"name": "Costway 10000 BTU ASHRAE 3-in-1 Portable (10,000 BTU)",
+"cents": 22100
+},
+"Costway|8000 BTU ASHRAE 3-in-1 Portable": {
+"name": "Costway 8000 BTU ASHRAE 3-in-1 Portable (8,000 BTU)",
+"cents": 16200
+},
+"Costway|8000 BTU ASHRAE 3-in-1 Portable with 24H Timer (Grey)": {
+"name": "Costway 8000 BTU ASHRAE 3-in-1 Portable with 24H Timer (Grey) (8,000 BTU)",
+"cents": 20700
+},
+"Costway|6000 BTU Portable with Cooler and Dehumidifier Modes": {
+"name": "Costway 6000 BTU Portable with Cooler and Dehumidifier Modes (6,000 BTU)",
+"cents": 20700
+},
+"Costway|8000/10000 BTU Portable with Fan and Dehumidifier": {
+"name": "Costway 8000/10000 BTU Portable with Fan and Dehumidifier (8,000 BTU)",
+"cents": 19800
+},
+"Costway|14000 BTU Smart Portable": {
+"name": "Costway 14000 BTU Smart Portable (14,000 BTU)",
+"cents": 34200
+},
+"Costway|9000 BTU Wall-Mounted Split with Heater": {
+"name": "Costway 9000 BTU Wall-Mounted Split with Heater (9,000 BTU)",
+"cents": 45000
+},
+"Costway|12,000 BTU Mini Split with Heat Pump": {
+"name": "Costway 12,000 BTU Mini Split with Heat Pump (12,000 BTU)",
+"cents": 52900
+},
+"Costway|12000 BTU Mini Split 20 SEER2 (115 V)": {
+"name": "Costway 12000 BTU Mini Split 20 SEER2 (115 V) (12,000 BTU)",
+"cents": 51700
+},
+"Costway|24,000 BTU Mini Split with Heat Pump and Smart Control": {
+"name": "Costway 24,000 BTU Mini Split with Heat Pump and Smart Control (24,000 BTU)",
+"cents": 101700
+},
+"Midea|DUO 10,000 BTU SACC Smart Inverter Portable": {
+"name": "Midea DUO 10,000 BTU SACC Smart Inverter Portable (10,000 BTU)",
+"cents": 38700
+},
+"LG|12,200 BTU Smart Wi-Fi Window AC with Heat (Refurbished)": {
+"name": "LG 12,200 BTU Smart Wi-Fi Window AC with Heat (Refurbished) (12,200 BTU)",
+"cents": 36000
+},
+"LG|8000 BTU Smart Window AC": {
+"name": "LG 8000 BTU Smart Window AC (8,000 BTU)",
+"cents": 28800
+},
+"Black+Decker|BD05MWT6 5000 BTU Window AC": {
+"name": "Black+Decker BD05MWT6 5000 BTU Window AC (5,000 BTU)",
+"cents": 16200
+},
+"Commercial Cool|CWAM08W6C 8000 BTU Window AC": {
+"name": "Commercial Cool CWAM08W6C 8000 BTU Window AC (8,000 BTU)",
+"cents": 22800
+},
+"GE|Portable Air Conditioner (White)": {
+"name": "GE Portable Air Conditioner (White)",
+"cents": 15200
+},
+"Simzlife|8000 BTU 3-in-1 Portable": {
+"name": "Simzlife 8000 BTU 3-in-1 Portable (8,000 BTU)",
+"cents": 18900
+},
+"Zafro|10000 BTU Portable (6000 BTU SACC)": {
+"name": "Zafro 10000 BTU Portable (6000 BTU SACC) (6,000 BTU)",
+"cents": 24300
+},
+"Costway|6000 BTU Portable with Dehumidifier and Fan (350 sq ft)": {
+"name": "Costway 6000 BTU Portable with Dehumidifier and Fan (350 sq ft) (6,000 BTU)",
+"cents": 21600
+},
+"Costway|8000/10000 BTU ASHRAE 3-in-1 Portable with Remote": {
+"name": "Costway 8000/10000 BTU ASHRAE 3-in-1 Portable with Remote (8,000 BTU)",
+"cents": 21600
+},
+"Costway|X-Pro 35000 BTU 2 Zone Ceiling Cassette Mini Split": {
+"name": "Costway X-Pro 35000 BTU 2 Zone Ceiling Cassette Mini Split (35,000 BTU)",
+"cents": 393300
+},
+"Costway|X-Pro 18000 BTU 2 Zone Concealed Ducted Mini Split (9K + 9K)": {
+"name": "Costway X-Pro 18000 BTU 2 Zone Concealed Ducted Mini Split (9K + 9K) (18,000 BTU)",
+"cents": 189900
+},
+"Costway|X-Pro 35000 BTU 2/3/4 Zone Mini Split Heat Pump": {
+"name": "Costway X-Pro 35000 BTU 2/3/4 Zone Mini Split Heat Pump (35,000 BTU)",
+"cents": 127800
+},
+"Costway|24k BTU 2/3 Zone Mini Split 23 SEER2": {
+"name": "Costway 24k BTU 2/3 Zone Mini Split 23 SEER2 (24,000 BTU)",
+"cents": 141300
+},
+"Costway|18k BTU 2 Zone Mini Split 22 SEER2": {
+"name": "Costway 18k BTU 2 Zone Mini Split 22 SEER2 (18,000 BTU)",
+"cents": 122400
+},
+"Costway|9000–24000 BTU Wi-Fi Mini Split and Heater with Installation Kit": {
+"name": "Costway 9000–24000 BTU Wi-Fi Mini Split and Heater with Installation Kit (9,000 BTU)",
+"cents": 45000
+},
+"Costway|12000 BTU Mini Split Heat Pump with Full Installation Kit": {
+"name": "Costway 12000 BTU Mini Split Heat Pump with Full Installation Kit (12,000 BTU)",
+"cents": 45900
+},
+"Costway|2/3/5 Ton Central AC Heat Pump System with Air Handler (17–19 SEER2)": {
+"name": "Costway 2/3/5 Ton Central AC Heat Pump System with Air Handler (17–19 SEER2) (24,000 BTU)",
+"cents": 297000
+},
+"Costway|2–3 / 4–5 Ton Central AC with Air Handler (17–20 SEER2)": {
+"name": "Costway 2–3 / 4–5 Ton Central AC with Air Handler (17–20 SEER2) (24,000 BTU)",
+"cents": 306000
+},
+"Lithzen|12000/18000/24000 BTU Wi-Fi Mini Split and Heater (18.2 SEER2)": {
+"name": "Lithzen 12000/18000/24000 BTU Wi-Fi Mini Split and Heater (18.2 SEER2) (12,000 BTU)",
+"cents": 45000
+},
+"Lithzen|18000 BTU Mini Split Heat Pump (17 SEER2)": {
+"name": "Lithzen 18000 BTU Mini Split Heat Pump (17 SEER2) (18,000 BTU)",
+"cents": 54000
+},
+"Lithzen|24000 BTU Mini Split Heat Pump (17 SEER2)": {
+"name": "Lithzen 24000 BTU Mini Split Heat Pump (17 SEER2) (24,000 BTU)",
+"cents": 77400
+},
+"MRCOOL|DIY 5th Gen 18K 2 Zone Mini Split (9K + 9K)": {
+"name": "MRCOOL DIY 5th Gen 18K 2 Zone Mini Split (9K + 9K) (18,000 BTU)",
+"cents": 314900
+},
+"Etust|18000 BTU Inverter Mini Split Heat Pump (21 SEER2)": {
+"name": "Etust 18000 BTU Inverter Mini Split Heat Pump (21 SEER2) (18,000 BTU)",
+"cents": 62100
+},
+"Etust|17000 BTU Inverter Mini Split Heat Pump (17 SEER2)": {
+"name": "Etust 17000 BTU Inverter Mini Split Heat Pump (17 SEER2) (17,000 BTU)",
+"cents": 47700
+}
+}

@@ -1,0 +1,8 @@
+# Files that must not be published as part of the website
+worker.js
+wrangler.jsonc
+wrangler.toml
+api/
+node_modules/
+.git/
+.wrangler/

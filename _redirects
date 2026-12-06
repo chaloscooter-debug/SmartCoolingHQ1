@@ -1,0 +1,4 @@
+# Old policy addresses moved to clearer ones (permanent redirects)
+/about/     /about-us/              301
+/shipping/  /delivery-information/  301
+/terms/     /terms-and-conditions/  301
