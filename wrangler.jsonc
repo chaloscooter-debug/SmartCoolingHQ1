@@ -8,5 +8,10 @@
     "binding": "ASSETS",
     "not_found_handling": "404-page",
     "run_worker_first": ["/api/*"]
-  }
+  },
+  // Emails you when a customer asks to pay by bank transfer or PayPal (api/payment-request.js).
+  // Needs Email Routing on smartcoolinghq.com with this address verified as a destination.
+  "send_email": [
+    { "name": "ORDER_EMAIL", "destination_address": "smartcoolinghq@gmail.com" }
+  ]
 }

@@ -1464,3 +1464,6 @@ PRODUCTS.push.apply(PRODUCTS, [
   ]
  }
 ]);
+
+// Link products to their photo in IMG (Dec 2026)
+PRODUCTS.forEach(function(p){ if(!p.img){ var k='p-'+(p.brand+' '+p.series).toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,''); if(IMG[k]) p.img=k; } });

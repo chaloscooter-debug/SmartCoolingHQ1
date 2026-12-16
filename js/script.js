@@ -137,7 +137,7 @@ var cart = [];      // [{k:'Brand|Series', q:2}]
 var wish = [];      // ['Brand|Series']
 var orderRef = '';
 var payMethod = 'bank';
-var PAY_LABELS = {bank:'Bank Transfer', paypal:'PayPal', crypto:'Crypto', card:'Credit / Debit Card'};
+var PAY_LABELS = {bank:'Bank Transfer', paypal:'PayPal', card:'Credit / Debit Card'};
 
 function loadState(){
   try{
@@ -296,7 +296,63 @@ function renderCheckout(msg){
     + '<section class="info-box"><h2>Or send us your order</h2><p>Prefer to talk first or pay another way? Send the order and we will confirm it with you.</p>'
     + '<div class="ob-send"><a class="wa-btn" target="_blank" rel="noopener" onclick="track(\'Order sent\', {method: \'whatsapp\'})" href="https://wa.me/'+WA_NUMBER+'?text='+encodeURIComponent(txt)+'">\uD83D\uDCAC Send order on WhatsApp</a>'
     + '<a class="mail-btn" onclick="track(\'Order sent\', {method: \'email\'})" href="mailto:'+SHOP_EMAIL+'?subject='+encodeURIComponent('Order '+orderRef)+'&body='+encodeURIComponent(txt)+'">\u2709 Send order by email</a></div>'
-    + '<p><a href="/#payments">See all payment methods</a></p></section></div>';
+    + '<p><a href="/#payments">See all payment methods</a></p></section></div>'
+    + payOtherBox();
+  if(location.hash === '#pay-other'){ var b = document.getElementById('pay-other'); if(b) b.scrollIntoView(); }
+}
+// ── BANK TRANSFER / PAYPAL: the customer asks for the details, the Worker emails the shop ──
+var PAY_REQUEST_ENDPOINT = '/api/payment-request';
+function payOtherBox(){
+  var m = (payMethod === 'paypal') ? 'paypal' : 'bank';
+  return '<section class="info-box pay-other" id="pay-other"><h2>Pay by bank transfer or PayPal</h2>'
+    + '<p>Tell us how you want to pay. We email you our bank or PayPal details for this order. Use your order number <b>'+esc(orderRef)+'</b> as the payment reference.</p>'
+    + '<form id="pr-form" onsubmit="return sendPayRequest(event)" novalidate>'
+    + '<fieldset class="pr-methods"><legend>Payment method</legend>'
+    + '<label><input type="radio" name="method" value="bank"'+(m==='bank'?' checked':'')+'> Bank transfer</label>'
+    + '<label><input type="radio" name="method" value="paypal"'+(m==='paypal'?' checked':'')+'> PayPal</label></fieldset>'
+    + '<div class="pr-fields">'
+    + '<label>Full name <span class="req">*</span><input name="name" required autocomplete="name" maxlength="100"></label>'
+    + '<label>Email for the payment details <span class="req">*</span><input type="email" name="email" required autocomplete="email" maxlength="200"></label>'
+    + '<label>Phone or WhatsApp <span class="opt">optional</span><input type="tel" name="phone" autocomplete="tel" maxlength="40"></label>'
+    + '<label class="wide">Anything we should know <span class="opt">optional</span><textarea name="note" rows="2" maxlength="500"></textarea></label>'
+    + '<label class="pr-hp" aria-hidden="true">Leave this empty <input name="website" tabindex="-1" autocomplete="off"></label>'
+    + '</div>'
+    + '<button type="submit" class="btn-yel" id="pr-btn">Request payment details</button>'
+    + '<p class="co-msg" id="pr-msg" role="alert"></p>'
+    + '<p class="rp-small">We use your name and email only to send the payment details and handle this order. See our <a href="/privacy/">privacy policy</a>.</p>'
+    + '</form></section>';
+}
+function sendPayRequest(e){
+  if(e) e.preventDefault();
+  var f = document.getElementById('pr-form'), msg = document.getElementById('pr-msg'), btn = document.getElementById('pr-btn');
+  var d = new FormData(f), method = d.get('method'), name = String(d.get('name')||'').trim(), email = String(d.get('email')||'').trim();
+  if(!method){ msg.textContent = 'Please choose bank transfer or PayPal.'; return false; }
+  if(name.length < 2){ msg.textContent = 'Please enter your name.'; f.name.focus(); return false; }
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)){ msg.textContent = 'Please enter a valid email address.'; f.email.focus(); return false; }
+  payMethod = method; saveState();
+  btn.disabled = true; btn.textContent = 'Sending\u2026'; msg.textContent = '';
+  var body = {ref: orderRef, items: cart, method: method, name: name, email: email, phone: d.get('phone'), note: d.get('note'), website: d.get('website')};
+  fetch(PAY_REQUEST_ENDPOINT, {method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify(body)})
+    .then(function(r){ return r.json().then(function(x){ return {ok:r.ok, d:x}; }, function(){ return {ok:false, d:{}}; }); })
+    .then(function(r){
+      if(r.ok && r.d.ok){
+        track('Payment details requested', {method: method});
+        document.getElementById('pay-other').innerHTML = '<h2>Request sent</h2><p>Thank you, '+esc(name)+'. We have your request to pay by <b>'+PAY_LABELS[method]+'</b> for order <b>'+esc(orderRef)+'</b>.</p>'
+          + '<p>We will email the payment details to <b>'+esc(email)+'</b>. When you pay, use <b>'+esc(orderRef)+'</b> as the reference. Your order is confirmed once we have confirmed it with you by email or WhatsApp.</p>'
+          + '<p>Not received anything? Check your spam folder, or <a target="_blank" rel="noopener" href="https://wa.me/'+WA_NUMBER+'?text='+encodeURIComponent(orderText())+'">message us on WhatsApp</a>.</p>';
+        return;
+      }
+      payFail(r.d.message, method);
+    })
+    .catch(function(){ payFail(null, method); });
+  return false;
+}
+function payFail(message, method){
+  var btn = document.getElementById('pr-btn'), msg = document.getElementById('pr-msg');
+  btn.disabled = false; btn.textContent = 'Request payment details';
+  var txt = orderText().replace(/Payment method: .*/, 'Payment method: '+PAY_LABELS[method]+' (please send me the details)');
+  msg.innerHTML = esc(message || 'We could not send your request just now.')
+    + (message ? '' : ' Please send it <a href="mailto:'+SHOP_EMAIL+'?subject='+encodeURIComponent('Payment details for order '+orderRef)+'&body='+encodeURIComponent(txt)+'">by email</a> or <a target="_blank" rel="noopener" href="https://wa.me/'+WA_NUMBER+'?text='+encodeURIComponent(txt)+'">on WhatsApp</a> instead.');
 }
 function payByCard(){
   track('Card payment started', cartSummary());
