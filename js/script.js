@@ -137,7 +137,7 @@ var cart = [];      // [{k:'Brand|Series', q:2}]
 var wish = [];      // ['Brand|Series']
 var orderRef = '';
 var payMethod = 'bank';
-var PAY_LABELS = {bank:'Bank Transfer', paypal:'PayPal', card:'Credit / Debit Card'};
+var PAY_LABELS = {bank:'Bank Transfer', paypal:'PayPal', card:'Card or local payment method'};
 
 function loadState(){
   try{
@@ -287,11 +287,11 @@ function renderCheckout(msg){
     + '<div class="ob-total"><span>Delivery</span><span>'+(below ? 'Quoted separately for orders under '+money(FREE_DELIVERY_OVER) : 'Free')+'</span></div>'
     + '<div class="ob-total"><span>Total</span><strong>'+money(total)+'</strong></div></div>'
     + '<div class="co-grid">'
-    + '<section class="info-box"><h2>Pay by card</h2>'
+    + '<section class="info-box"><h2>Pay by card or local payment method</h2>'
     + (below
         ? '<p>Card checkout is available for orders of '+money(FREE_DELIVERY_OVER)+' or more. For this order, send it to us and we will reply with the delivery cost.</p>'
-        : '<p>You are taken to a secure Stripe payment page to enter your delivery address and card details. We never see your card number.</p>'
-          + '<button type="button" class="btn-yel" id="pay-btn" onclick="payByCard()">Pay '+money(total)+' by card</button>')
+        : '<p>You are taken to a secure Stripe payment page to enter your delivery address and pay by card, Apple Pay, Google Pay or a local method such as iDEAL | Wero, Bancontact, EPS, Przelewy24, BLIK, SEPA Direct Debit or Klarna. Only the methods available in your country are shown. We never see your card number or bank login.</p>'
+          + '<button type="button" class="btn-yel" id="pay-btn" onclick="payByCard()">Pay '+money(total)+' securely</button>')
     + '<p class="co-msg" id="co-msg" role="alert">'+(msg ? esc(msg) : '')+'</p></section>'
     + '<section class="info-box"><h2>Or send us your order</h2><p>Prefer to talk first or pay another way? Send the order and we will confirm it with you.</p>'
     + '<div class="ob-send"><a class="wa-btn" target="_blank" rel="noopener" onclick="track(\'Order sent\', {method: \'whatsapp\'})" href="https://wa.me/'+WA_NUMBER+'?text='+encodeURIComponent(txt)+'">\uD83D\uDCAC Send order on WhatsApp</a>'

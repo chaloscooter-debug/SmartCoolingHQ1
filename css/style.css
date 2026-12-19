@@ -990,3 +990,13 @@ table.spec th{background:var(--bg);font-weight:700;width:40%}
 .pr-fields label{display:block}
 .pr-fields input,.pr-fields textarea{display:block;margin-top:6px}
 .pr-fields .opt{margin-left:4px}
+/* European payment method badges (Dec 2026) */
+.pay-icons{display:flex;flex-wrap:wrap;gap:6px}
+.pay.gp{background:#fff;color:#3c4043;border:1px solid #dadce0}
+.pay.id{background:#cc0066;color:#fff}
+.pay.bc{background:#005498;color:#fff}
+.pay.kl{background:#ffb3c7;color:#0b051d}
+.pay.sp{background:#2d4b8e;color:#fff}
+.pay.ep{background:#c8036f;color:#fff}
+.pay.p24{background:#d13239;color:#fff}
+.pay.bl{background:#000;color:#fff}
