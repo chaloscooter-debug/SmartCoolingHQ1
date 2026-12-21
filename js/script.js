@@ -1,3 +1,4 @@
+function VIS(){ return PRODUCTS.filter(function(p){ return !p.hidden; }); }
 // ── CONFIG ──
 var WA_NUMBER = '447536684838';
 var SHOP_EMAIL = 'smartcoolinghq@gmail.com';
@@ -479,13 +480,13 @@ function setFeatTab(t, el){
   renderFeatured();
 }
 function scrollFeat(d){
-  var list = featTab==='all' ? PRODUCTS : PRODUCTS.filter(function(p){return p.type===featTab;});
+  var list = featTab==='all' ? VIS() : VIS().filter(function(p){return p.type===featTab;});
   var maxOff = Math.max(0, Math.ceil(list.length/5)-1);
   featOffset = Math.min(maxOff, Math.max(0, featOffset+d));
   renderFeatured();
 }
 function renderFeatured(){
-  var list = featTab==='all' ? PRODUCTS : PRODUCTS.filter(function(p){return p.type===featTab;});
+  var list = featTab==='all' ? VIS() : VIS().filter(function(p){return p.type===featTab;});
   var slice = list.slice(featOffset*5, featOffset*5+5);
   if(!slice.length){ featOffset=0; slice=list.slice(0,5); }
   document.getElementById('feat-grid').innerHTML = slice.map(featCard).join('');
@@ -493,9 +494,9 @@ function renderFeatured(){
 
 // ── 3-COLUMN MINI LISTS ──
 function buildMiniLists(){
-  var newP = PRODUCTS.filter(function(p){return p.badge==='new';}).slice(0,4);
-  var saleP = PRODUCTS.filter(function(p){return !p.est;}).sort(function(a,b){return a.low-b.low;}).slice(0,4);
-  var viewP = PRODUCTS.filter(function(p){return p.type==='premiumSplitAC' && !p.est;}).slice(0,4);
+  var newP = VIS().filter(function(p){return p.badge==='new';}).slice(0,4);
+  var saleP = VIS().filter(function(p){return !p.est;}).sort(function(a,b){return a.low-b.low;}).slice(0,4);
+  var viewP = VIS().filter(function(p){return p.type==='premiumSplitAC' && !p.est;}).slice(0,4);
   document.getElementById('new-list').innerHTML = newP.map(miniCard).join('');
   document.getElementById('sale-list').innerHTML = saleP.map(miniCard).join('');
   document.getElementById('view-list').innerHTML = viewP.map(miniCard).join('');
@@ -520,26 +521,26 @@ function sbItem(on, attrs, label, n){
 function buildSidebar(){
   // Categories
   document.getElementById('sb-cats').innerHTML = TYPES.map(function(t){
-    var n = t==='all' ? PRODUCTS.length : PRODUCTS.filter(function(p){return p.type===t;}).length;
+    var n = t==='all' ? VIS().length : VIS().filter(function(p){return p.type===t;}).length;
     return sbItem(t===activeType, 'data-t="'+t+'" onclick="setCat(this)"', TL2[t], n);
   }).join('');
 
   // Brands
-  var brnds = ['all'].concat([...new Set(PRODUCTS.map(function(p){return p.brand;}))].sort());
+  var brnds = ['all'].concat([...new Set(VIS().map(function(p){return p.brand;}))].sort());
   document.getElementById('sb-brands').innerHTML = brnds.map(function(b){
-    var n = b==='all' ? PRODUCTS.length : PRODUCTS.filter(function(p){return p.brand===b;}).length;
+    var n = b==='all' ? VIS().length : VIS().filter(function(p){return p.brand===b;}).length;
     return sbItem(b===activeBrand, 'data-b="'+esc(b)+'" onclick="setBrand(this)"', b==='all' ? 'All Brands' : esc(b), n);
   }).join('');
 
   // Energy rating (counts come from the product list)
   document.getElementById('sb-energy').innerHTML = RATINGS.map(function(r, i){
-    var n = r==='' ? PRODUCTS.length : PRODUCTS.filter(function(p){return p.rating===r;}).length;
+    var n = r==='' ? VIS().length : VIS().filter(function(p){return p.rating===r;}).length;
     return sbItem(r===activeRating, 'onclick="setRating('+i+')"', r==='' ? 'All Ratings' : r, n);
   }).join('');
 
   // Price range
   document.getElementById('sb-price').innerHTML = PRICES.map(function(r, i){
-    var n = PRODUCTS.filter(function(p){return p.low>=r.mn && p.low<r.mx;}).length;
+    var n = VIS().filter(function(p){return p.low>=r.mn && p.low<r.mx;}).length;
     return sbItem(r.mn===priceMin && r.mx===priceMax, 'onclick="setPrice('+i+')"', r.l, n);
   }).join('');
 }
@@ -562,7 +563,7 @@ function renderProducts(){
   var sq = document.getElementById('shop-q');
   if(sq) q = (sq.value||'').toLowerCase().trim();
   var sort = document.getElementById('sort-sel') ? document.getElementById('sort-sel').value : 'default';
-  var list = PRODUCTS.filter(function(p){
+  var list = VIS().filter(function(p){
     return (activeType==='all' || p.type===activeType)
       && (activeBrand==='all' || p.brand===activeBrand)
       && (!activeRating || p.rating===activeRating)
@@ -576,7 +577,7 @@ function renderProducts(){
   var note = document.getElementById('count-note');
   if(grid) grid.innerHTML = list.length ? list.map(shopCard).join('')
     : '<div class="no-results">No products match these filters. <button type="button" class="btn-plain" onclick="shopByType(\'all\')">Show all products</button></div>';
-  if(note) note.textContent = 'Showing '+list.length+' of '+PRODUCTS.length+' products';
+  if(note) note.textContent = 'Showing '+list.length+' of '+VIS().length+' products';
 }
 
 // ── 2026 redesign: category mega menu and product carousels ──

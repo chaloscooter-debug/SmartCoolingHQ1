@@ -1466,4 +1466,5 @@ PRODUCTS.push.apply(PRODUCTS, [
 ]);
 
 // Link products to their photo in IMG (Dec 2026)
-PRODUCTS.forEach(function(p){ if(!p.img){ var k='p-'+(p.brand+' '+p.series).toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,''); if(IMG[k]) p.img=k; } });
+PRODUCTS.forEach(function(p){ if(!p.img){ var k='p-'+(p.brand+' '+p.series).toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,''); if(IMG[k]) p.img=k; } if(!p.img) p.hidden=true; });
+// Products without a real photo are hidden from listings, filters and search (Dec 2026)
